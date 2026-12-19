@@ -57,6 +57,7 @@ User Experience (UX) focuses on creating meaningful, usable, and delightful inte
 - [Figma](https://www.figma.com/) – Collaborative design and prototyping platform.
 - [Axure](https://www.axure.com/) – Powerful tool for creating detailed, interactive prototypes.
 - [Whimsical](https://whimsical.com/) – Quick and easy wireframes, flowcharts, and diagrams.
+- [Kite (kite.new)](https://kite.new) – Agent-first design tool where humans and AI agents edit the same HTML/CSS canvas; hosted MCP server.
 
 ## UX Tools
 
